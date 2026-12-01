@@ -22,4 +22,5 @@ Click **Update and restart** and wait a moment. The game closes and opens again 
 ## Problems?
 - **The window is black or grey, but you can hear music:** close the game. In the **Smart Fellas** folder, double-click **Black screen - start the game with this**. From now on, start the game with that file instead.
 - **"Can't update in this folder":** move the **Smart Fellas** folder to your Desktop and start it from there.
+- **No "New version ready" even though there's a new version:** some school or work networks block the download site. Try it at home or on your phone's hotspot.
 - Anything else: send a screenshot to whoever invited you.
